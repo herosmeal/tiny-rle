@@ -1,0 +1,2 @@
+// RLE: each run as <count><char>
+f=require('fs'),{MAKEFUN_INPUT_DIR:I='/input',MAKEFUN_OUTPUT_DIR:O='/output'}=process.env,n=f.readdirSync(I)[0],s=''+f.readFileSync(I+'/'+n);f.writeFileSync(O+'/'+n.slice(0,-2)+'out',s.replace(/\d+\n|([A-Z])\1*/g,(m,c)=>m.length+c||''))
